@@ -1,0 +1,41 @@
+<!-- ...existing code... -->
+<header class="bg-neutral-950 shadow-lg">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3">
+        <span class="text-2xl font-extrabold text-orange-500 tracking-tight">SIFAT</span>
+        <!-- Desktop Nav -->
+        <nav class="space-x-6 hidden md:flex">
+            <a href="index.html" class="transition text-neutral-200 hover:text-orange-500 font-semibold">Home</a>
+            <a href="about.html" class="transition text-neutral-200 hover:text-orange-500 font-semibold">About</a>
+            <a href="project.html" class="transition text-neutral-200 hover:text-orange-500 font-semibold">Projects</a>
+            <a href="contact.html" class="transition text-neutral-200 hover:text-orange-500 font-semibold">Contact</a>
+        </nav>
+        <!-- Hamburger Button -->
+        <button id="nav-toggle" class="md:hidden text-neutral-200 focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+                 viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+        </button>
+    </div>
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+        <nav class="flex flex-col space-y-2">
+            <a href="index.html" class="transition text-neutral-200 hover:text-orange-500 font-semibold">Home</a>
+            <a href="about.html" class="transition text-neutral-200 hover:text-orange-500 font-semibold">About</a>
+            <a href="project.html" class="transition text-neutral-200 hover:text-orange-500 font-semibold">Projects</a>
+            <a href="contact.html" class="transition text-neutral-200 hover:text-orange-500 font-semibold">Contact</a>
+        </nav>
+    </div>
+</header>
+<script>
+    // Toggle mobile menu
+    document.addEventListener('DOMContentLoaded', function () {
+        const btn = document.getElementById('nav-toggle');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    });
+</script>
+<!-- ...existing code... -->
